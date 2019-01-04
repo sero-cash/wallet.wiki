@@ -1,2 +1,2 @@
 
-[简体中文](https://wiki.sero.cash/zh/index.html?file=Start/wallet-trouble-shooting-help)
+[常见问题](https://wiki.sero.cash/zh/index.html?file=Start/wallet-trouble-shooting-help)
